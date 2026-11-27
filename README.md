@@ -8,8 +8,10 @@ Makefiles are entry points, but their targets are usually discovered by reading 
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-makefile-doc
+pip install "git+https://github.com/Trysac/u279-makefile-doc"
 ```
 
 The import name is `makefile_doc`. The package uses only the Python standard library and requires Python >= 3.10.
