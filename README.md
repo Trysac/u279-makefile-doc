@@ -1,7 +1,6 @@
 # makefile-doc
 
 [![CI](https://github.com/Trysac/u279-makefile-doc/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u279-makefile-doc/actions/workflows/ci.yml)
-[![PyPI version](https://badge.fury.io/py/trysac-makefile-doc.svg)](https://pypi.org/project/trysac-makefile-doc/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Makefiles are entry points, but their targets are usually discovered by reading the file. The common awk help one-liner breaks on multiple targets, line continuations or double-colon rules, and README target tables go stale. `makefile-doc` parses documented targets once and renders terminal help, a Markdown table and a phony-target check from the same parsed model.
